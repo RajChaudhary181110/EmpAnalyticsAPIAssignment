@@ -1,0 +1,6 @@
+@EmpAnalyticsAPIAssignment_HostAddress = http://localhost:5262
+
+GET {{EmpAnalyticsAPIAssignment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

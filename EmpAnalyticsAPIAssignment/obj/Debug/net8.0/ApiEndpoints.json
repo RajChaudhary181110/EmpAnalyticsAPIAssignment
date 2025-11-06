@@ -1,0 +1,32 @@
+[
+  {
+    "ContainingType": "EmpAnalyticsAPIAssignment.Controllers.EmployeesAnalyticsAPI",
+    "Method": "GetAverageSalaryAnalytics",
+    "RelativePath": "api/analytics/average-salary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EmpAnalyticsAPIAssignment.Controllers.EmployeesAnalyticsAPI",
+    "Method": "GetDepartmentAnalytics",
+    "RelativePath": "api/analytics/department-salary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EmpAnalyticsAPIAssignment.Controllers.EmployeesAnalyticsAPI",
+    "Method": "GetTopDepartmentAnalytics",
+    "RelativePath": "api/analytics/top-department",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
